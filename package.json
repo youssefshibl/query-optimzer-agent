@@ -1,0 +1,30 @@
+{
+  "name": "query-optimzer-agent",
+  "version": "1.0.0",
+  "description": "Interactive CLI agent that uses an LLM with tools to inspect and optimize PostgreSQL queries",
+  "license": "ISC",
+  "author": "",
+  "type": "module",
+  "bin": {
+    "dbagent": "./dist/main.js"
+  },
+  "scripts": {
+    "start": "tsx src/main.ts",
+    "dbagent": "tsx src/main.ts",
+    "build": "tsc",
+    "typecheck": "tsc --noEmit"
+  },
+  "dependencies": {
+    "@anthropic-ai/sdk": "^0.57.0",
+    "dotenv": "^16.5.0",
+    "langsmith": "^0.8.9",
+    "openai": "^5.8.2",
+    "pg": "^8.16.0"
+  },
+  "devDependencies": {
+    "@types/node": "^22.15.30",
+    "@types/pg": "^8.15.4",
+    "tsx": "^4.20.3",
+    "typescript": "^5.8.3"
+  }
+}
